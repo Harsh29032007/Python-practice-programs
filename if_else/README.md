@@ -1,2 +1,2 @@
 # If Else
-Programs related to conditional statements.
+Programs related to types of operators and conditional statements 
