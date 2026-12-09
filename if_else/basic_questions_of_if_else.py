@@ -14,7 +14,18 @@ elif age < 18:
     print("you cannot work")
 print("End of code")    
 
-#Q2: Grade calculator
+#Q2: Largest of three number
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+if a >= b and a >= c:
+    print("Largest =", a)
+elif b >= a and b >= c:
+    print("Largest =", b)
+else:
+    print("Largest =", c)
+
+#Q3: Grade calculator
 score = float(input("Please enter your score: "))
 if score >=80:
     print("Congratulations!")
@@ -31,7 +42,7 @@ elif score <40 and score >=35:
 else:
     print("Sorry, you failed.")
 
-#Q3: Calculator
+#Q4: Calculator
 a = float(input("Enter your 1st Number: "))
 b = float(input("Enter your 1st Number: "))
 op =(input("Enter operator(+,-,*,/,%,**): "))
